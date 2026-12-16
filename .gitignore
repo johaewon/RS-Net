@@ -1,0 +1,40 @@
+# Local research archives and credentials
+_archive/
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+wandb/
+
+# Data and model checkpoints
+data/
+datasets/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.zip
+*.pkl
+*.npy
+*.npz
+
+# Environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+*.o
+build/
+dist/
+*.egg-info/
+logs/
+outputs/
+.DS_Store
+Thumbs.db
